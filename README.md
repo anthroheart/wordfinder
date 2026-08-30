@@ -2,7 +2,7 @@
 
 The Wordfinder physical/metaphysical/spiritual/etc measurement and discovery tool, using Multihashing. Use it to find answers to your questions: in scientific matters, hypotheses or research, it will also give numbers.
 
-If you ask the same emotionally-based question twice in a row with the same intention, it could land differently the 2nd time, due to the One Moment principle: it seems that the hash, despite looking the exact same, embeds the current timeless moment, updating to your current circumstances. Though, I'm not fully sure about "old hashes may expire and need to be reasked".
+If you ask the same emotionally-based question twice in a row with the same intention, it could land differently the 2nd time, due to the One Moment principle: it seems that the hash, despite looking the exact same, embeds the current timeless moment, updating to your current circumstances. Though, I'm not fully sure about this "old hashes may expire and need to be reasked" implication, we currently haven't asked if they do.
 
 It is known that if person A asks a question about themselves, then reads it and gets X result, and then person B asks the exact same question about B himself, and gets Y result, this variance can stem from the Hash accurately differentiating and replying to person A and B's situations.
 
