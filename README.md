@@ -1,10 +1,11 @@
 # WordFinder
 
-The wordfinder metaphysical measurement tool, using multihashing. Use it during hypothesis or research to find preliminary numbers to test.
+The Wordfinder metaphysical measurement and discovery tool, using Multihashing. Use it during hypothesis or research to find answers to your questions: in scientific matters, it will also give numbers.
 
-It works like tarot in ways, that you should not ask the same question twice in a row with same intention if it is emotionally based, as it could land differently the 2nd time.
+If you ask the same emotionally-based question twice in a row with the same intention, it could land differently the 2nd time, due to the One Moment principle: it seems that the hash, despite looking the exact same, embeds the current timeless moment.
+It is known that if person A asks a question about themselves, then reads it and gets X result, and then person B asks the exact same question about B himself, and gets Y result, this variance can stem from the Hash accurately differentiating and replying to person A and B's situations.
 
-You can ask the same question with same intention to help verify numeric or other readings.
+You can ask the same question with same intention to help verify numeric, pendulum, manual tarot, psychics, claims, other readings and many other things.
 
 Set the Focus Phrase, then choose Symbol, Number or Letters. Then pick the half of the range that feels stronger energetically, and drilldown to your answer.
 
